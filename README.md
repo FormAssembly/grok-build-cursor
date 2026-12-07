@@ -4,6 +4,12 @@ Connects Grok Build to a FormAssembly account through the hosted MCP server at `
 
 The server owns the tools. This plugin supplies the server URL and a skill that tells the agent how to use them: share the preview URL while a new form is still building, and publish only when the user asks.
 
+The plugin is free. Use of FormAssembly is covered by these documents:
+
+- [Master Subscription Agreement](https://app.formassembly.ai/legal/terms)
+- [Privacy Policy](https://app.formassembly.ai/legal/privacy)
+- [Data Processing Agreement](https://app.formassembly.ai/legal/dpa)
+
 ## Install for a local test
 
 Copy this directory to `~/.cursor/plugins/local/formassembly`, then run **Developer: Reload Window**. Confirm the FormAssembly server and the `formassembly` skill in **Customize**.
