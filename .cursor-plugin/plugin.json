@@ -1,0 +1,7 @@
+{
+  "name": "formassembly",
+  "version": "1.0.0",
+  "description": "Connect Grok Build to a FormAssembly account. Build, edit, and publish workflows through the hosted FormAssembly MCP server.",
+  "keywords": ["formassembly", "forms", "workflows", "mcp"],
+  "homepage": "https://app.formassembly.ai"
+}
